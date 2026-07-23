@@ -6,6 +6,7 @@ Dr. Vincenzo Bumbalo, MD Psicoterapeuta Analitico, Psicoanalista ad Orientamento
 
 Dedicato a
 Santa Sandra Sabattini
+
 Una Santa dall'Ordinarietà Luminosissima, a cui mi ispiro.
 
 INTRODUZIONE
