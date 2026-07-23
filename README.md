@@ -5,7 +5,7 @@ La	Configurazione	Psichica	di	Sandra	Sabattini: Un'Analisi Psicoanalitica della 
 Dr. Vincenzo Bumbalo, MD Psicoterapeuta Analitico, Psicoanalista ad Orientamento Junghiano, Clinico Fenomenologo, Ricercatore Indipendente in Psicologia e Linguistica
 
 Dedicato a
-Santa Sandra Sabattini
+Santa Sandra Sabattini,
 
 Una Santa dall'Ordinarietà Luminosissima, a cui mi ispiro.
 
