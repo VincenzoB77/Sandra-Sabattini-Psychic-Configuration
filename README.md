@@ -77,7 +77,7 @@ L'analisi psicoanalitica e fenomenologica della vita di Sandra Sabattini permett
 Dr. Vincenzo Bumbalo, MD | La Configurazione Psichica di Sandra Sabattini | Ricerca Indipendente
 
 © 2026 Vincenzo Bumbalo. All rights reserved.
-© 2026 Dr. Vincenzo Bumbalo. All rights reserved. This work is fully protected by international copyright legislation. Any unauthorized use, reproduction, distribution, storage, or transmission is strictly forbidden and will be prosecuted under applicable law. No part of this material may be copied, archived, or disseminated without prior written authorization from the author.
+This work is fully protected by international copyright legislation. Any unauthorized use, reproduction, distribution, storage, or transmission is strictly forbidden and will be prosecuted under applicable law. No part of this material may be copied, archived, or disseminated without prior written authorization from the author.
 
 Questo studio analizza la configurazione psichica di Sandra Sabattini attraverso una prospettiva psicoanalitica e fenomenologica, mettendo in luce una forma rara di integrazione tra Io e Sé. La vita di Sandra viene interpretata non in chiave devozionale, ma come esempio clinicamente intelligibile di sublimazione non nevrotica, caratterizzata da una qualità della presenza, della cura e della relazione non centrata sull’Io. Il lavoro esplora la stabilità dell’Io, la coerenza del Sé, la fenomenologia dei gesti quotidiani, la dimensione archetipica del femminile e la qualità del sacro come modalità del funzionamento psichico. 
 
